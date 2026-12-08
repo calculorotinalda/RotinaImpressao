@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-PT" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RotinaImpressao — Professional Printer Management</title>
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="RotinaImpressao" class="brand-logo" />
+        <div>
+          <div class="brand-title">RotinaImpressao</div>
+          <div class="brand-subtitle">Professional Printer Management</div>
+        </div>
+      </div>
+
+      <div class="nav-section-label">Monitorização</div>
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="printers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>Impressoras</span>
+          <span class="nav-badge" id="nav-printers-count">0</span>
+        </button>
+        <button class="nav-item" data-view="queues">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>
+          <span>Filas de Impressão</span>
+          <span class="nav-badge" id="nav-jobs-count">0</span>
+        </button>
+      </nav>
+
+      <div class="nav-section-label">Diagnóstico &amp; Rede</div>
+      <nav class="nav-list">
+        <button class="nav-item" data-view="diagnostics">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          <span>Diagnóstico Inteligente</span>
+        </button>
+        <button class="nav-item" data-view="network">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          <span>Rede &amp; Scanner</span>
+        </button>
+        <button class="nav-item" data-view="ports">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="10" rx="2"/><circle cx="7" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="17" cy="12" r="1.5"/></svg>
+          <span>Portas &amp; Drivers</span>
+        </button>
+      </nav>
+
+      <div class="nav-section-label">Administração</div>
+      <nav class="nav-list">
+        <button class="nav-item" data-view="reports">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Relatórios &amp; Backups</span>
+        </button>
+        <button class="nav-item" data-view="settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span>Definições</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="slogan-box">
+          <strong>RotinaImpressao v1.0</strong>
+          Controlo total. Impressão sem complicações.
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="global-search" class="search-input" type="search" placeholder="Pesquisar impressoras, IP, porta, controlador ou documento..." />
+        </div>
+
+        <div class="topbar-right">
+          <div id="spooler-pill" class="status-pill status-Online" title="Estado do Serviço Windows Print Spooler">
+            <span class="status-dot"></span>
+            <span id="spooler-pill-text">Spooler: A verificar...</span>
+          </div>
+
+          <button id="btn-restart-spooler-top" class="btn btn-sm" title="Reiniciar serviço Windows Print Spooler">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+            <span>Spooler</span>
+          </button>
+
+          <button id="btn-admin-badge" class="btn btn-sm" title="Estado de privilégios Windows">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span id="admin-badge-text">A verificar...</span>
+          </button>
+
+          <button id="btn-refresh-now" class="btn btn-primary btn-sm" title="Atualizar dados em tempo real">
+            <svg id="refresh-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+            <span>Atualizar</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="view-container" class="content-scroll">
+        <div class="empty-state">
+          <h4>A carregar RotinaImpressao...</h4>
+          <p>A comunicar com o Windows Print Spooler e a consultar impressoras instaladas.</p>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal & Toast roots -->
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-container"></div>
+
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/printers.js"></script>
+  <script src="js/diagnostics.js"></script>
+</body>
+</html>

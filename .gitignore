@@ -1,0 +1,12 @@
+# .NET build outputs
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.cache
+.vs/
+TestResults/
+
+# Large compiled binaries (can be regenerated via .\build.ps1 or uploaded as GitHub Releases)
+dist/

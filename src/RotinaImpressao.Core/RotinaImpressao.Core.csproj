@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>RotinaImpressao.Core</AssemblyName>
+    <RootNamespace>RotinaImpressao.Core</RootNamespace>
+    <Version>1.0.0</Version>
+    <Company>RotinaImpressao</Company>
+    <Product>RotinaImpressao</Product>
+  </PropertyGroup>
+</Project>

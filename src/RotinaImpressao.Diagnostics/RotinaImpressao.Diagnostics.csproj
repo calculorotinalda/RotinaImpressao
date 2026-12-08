@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>RotinaImpressao.Diagnostics</AssemblyName>
+    <RootNamespace>RotinaImpressao.Diagnostics</RootNamespace>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="RotinaImpressao.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RotinaImpressao.Core\RotinaImpressao.Core.csproj" />
+    <ProjectReference Include="..\RotinaImpressao.Infrastructure\RotinaImpressao.Infrastructure.csproj" />
+    <ProjectReference Include="..\RotinaImpressao.PrinterManager\RotinaImpressao.PrinterManager.csproj" />
+  </ItemGroup>
+</Project>

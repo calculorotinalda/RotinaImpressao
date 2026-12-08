@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>RotinaImpressao.Services</AssemblyName>
+    <RootNamespace>RotinaImpressao.Services</RootNamespace>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RotinaImpressao.Core\RotinaImpressao.Core.csproj" />
+    <ProjectReference Include="..\RotinaImpressao.Infrastructure\RotinaImpressao.Infrastructure.csproj" />
+    <ProjectReference Include="..\RotinaImpressao.PrinterManager\RotinaImpressao.PrinterManager.csproj" />
+    <ProjectReference Include="..\RotinaImpressao.Diagnostics\RotinaImpressao.Diagnostics.csproj" />
+  </ItemGroup>
+</Project>
